@@ -1,38 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
-<title id="title">Raghav Gangrade — Curious by default</title>
-<desc id="desc">Personal banner with an animated dotted ring around the question: what if?</desc>
-<defs>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#26313b" stroke-width=".65"/></pattern>
- <pattern id="dots" width="128" height="128" patternUnits="userSpaceOnUse"><circle cx="0" cy="0" r="2" fill="#52606b"/></pattern>
- <style>
- .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:2px}
- .name{font-family:Arial,Helvetica,sans-serif;font-weight:800;letter-spacing:-3px}
- .route{stroke-dasharray:7 9;animation:flow 8s linear infinite}
- @keyframes flow{to{stroke-dashoffset:-160}}
- @media(prefers-reduced-motion:reduce){.route{animation:none}}
- </style>
-</defs>
-<rect width="1280" height="440" rx="12" fill="#0d1117"/>
-<rect x="1" y="1" width="1278" height="438" rx="12" fill="url(#grid)" stroke="#303943"/>
-<rect x="1" y="1" width="1278" height="438" rx="12" fill="url(#dots)"/>
-<path d="M40 58V34H64 M1216 34H1240V58 M40 382V406H64 M1216 406H1240V382" stroke="#f68b45" stroke-width="2" fill="none"/>
-<circle cx="70" cy="72" r="4" fill="#f68b45"/>
-<text x="86" y="77" class="mono" font-size="12" fill="#a8b5c2">RAGHAV / PERSONAL WORKSPACE</text>
-<text x="68" y="155" class="name" font-size="65" fill="#f0f3f6">Raghav Gangrade.</text>
-<text x="70" y="214" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="600" fill="#f68b45">Curious by default.</text>
-<text x="70" y="254" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="600" fill="#f68b45">Building by instinct.</text>
-<text x="70" y="304" class="mono" font-size="12" fill="#a8b5c2">CODE / ROBOTS / HARDWARE / IDEAS</text>
-<text x="70" y="328" class="mono" font-size="12" fill="#a8b5c2">LEARNING THROUGH EXPERIMENTS</text>
-<path d="M70 365H720" stroke="#303943"/>
-<text x="70" y="390" class="mono" font-size="10" fill="#778594">INDORE, INDIA</text>
-<text x="470" y="390" class="mono" font-size="10" fill="#778594">OBSERVE. ITERATE. REPEAT.</text>
-<g transform="translate(855 76)">
- <circle cx="150" cy="144" r="133" fill="#10171e" stroke="#303943"/>
- <circle cx="150" cy="144" r="106" fill="none" stroke="#52606b" stroke-dasharray="2 10" class="route"/>
- <path d="M150 0V33 M150 255V288 M6 144H39 M261 144H294" stroke="#f68b45" stroke-width="2"/>
- <text x="150" y="91" text-anchor="middle" class="mono" font-size="11" fill="#a8b5c2">ALWAYS IN PROGRESS</text>
- <text x="150" y="140" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="40" font-weight="800" fill="#f0f3f6">WHAT IF?</text>
- <text x="150" y="181" text-anchor="middle" class="mono" font-size="12" fill="#f68b45">BUILD / TEST / LEARN</text>
- <text x="150" y="318" text-anchor="middle" class="mono" font-size="10" fill="#a8b5c2">ONE QUESTION LEADS TO ANOTHER.</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="650" viewBox="0 0 1280 650" role="img"><title>Raghav Gangrade. A mind with too many open tabs. Animated orbit around a floating idea cube.</title><defs><style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,"Liberation Mono",monospace;letter-spacing:2px}.spin{transform-origin:1000px 275px;animation:spin 36s linear infinite}.back{transform-origin:1000px 275px;animation:spin 26s linear infinite reverse}.flow{stroke-dasharray:6 14;animation:flow 12s linear infinite}.blink{animation:blink 1.4s steps(2,end) infinite}.float{animation:float 6s ease-in-out infinite}.scan{animation:scan 9s ease-in-out infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes flow{to{stroke-dashoffset:-200}}@keyframes blink{50%{opacity:0}}@keyframes float{50%{transform:translateY(-14px)}}@keyframes scan{50%{transform:translateX(250px)}}@media(prefers-reduced-motion:reduce){.spin,.back,.flow,.blink,.float,.scan{animation:none}}</style><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#222a25" stroke-width=".6"/></pattern></defs><rect width="1280" height="650" rx="16" fill="#101411"/><rect width="1280" height="590" rx="16" fill="url(#grid)"/>
+<path d="M40 84H1240" stroke="#3b443c"/><text x="44" y="51" class="mono" font-size="14" fill="#d5ff5f">RG / PERSONAL WORKSPACE</text><circle cx="1013" cy="46" r="4" fill="#d5ff5f"/><text x="1030" y="51" class="mono" font-size="12" fill="#c0c8be">ALWAYS EXPLORING</text>
+<text x="40" y="137" class="mono" font-size="12" fill="#91a18e">A MIND WITH TOO MANY OPEN TABS.</text>
+<text x="32" y="273" font-size="143" font-weight="900" letter-spacing="-10" fill="#f1f2e9">RAGHAV</text>
+<text x="35" y="377" font-size="105" font-weight="900" letter-spacing="-7" fill="#d5ff5f">GANGRADE<tspan fill="#f1f2e9">.</tspan></text>
+<text x="44" y="436" font-size="24" fill="#f1f2e9">Curiosity has a habit of becoming a project.</text>
+<text x="44" y="476" class="mono" font-size="12" fill="#91a18e">AI/ML UNDERGRAD / BUILDER / INDIA</text>
+<path d="M44 527H730" stroke="#3b443c"/><text x="44" y="557" class="mono" font-size="11" fill="#a6b39e">CODE. HARDWARE. PHYSICS. WHATEVER COMES NEXT.</text>
+<g opacity=".9"><circle cx="1000" cy="275" r="177" fill="#141b15" stroke="#3b443c"/>
+<circle cx="1000" cy="275" r="155" fill="none" stroke="#718260" stroke-dasharray="1 12" stroke-width="4" class="spin"/>
+<ellipse cx="1000" cy="275" rx="170" ry="69" fill="none" stroke="#d5ff5f" stroke-width="1.5" class="spin"/>
+<ellipse cx="1000" cy="275" rx="170" ry="69" fill="none" stroke="#91a18e" class="back"/>
+<path d="M1000 74V102 M1000 448V476 M797 275H825 M1175 275H1203" stroke="#d5ff5f" stroke-width="2"/>
+<g class="float"><path d="M1000 192L1070 232V313L1000 354L930 313V232Z" fill="#182219" stroke="#d5ff5f" stroke-width="2"/><path d="M930 232L1000 273L1070 232 M1000 273V354" fill="none" stroke="#d5ff5f" stroke-width="2"/><path d="M1000 192V273" stroke="#637849" stroke-dasharray="4 5"/>
+<text x="1000" y="242" font-size="20" font-weight="bold" text-anchor="middle" fill="#f1f2e9">WHAT IF</text><text x="1028" y="307" font-size="29" font-weight="bold" text-anchor="middle" fill="#d5ff5f">?</text></g>
+<circle cx="1000" cy="98" r="5" fill="#d5ff5f"/><text x="1000" y="520" text-anchor="middle" class="mono" font-size="11" fill="#a6b39e">IDEA → EXPERIMENT → REPEAT</text></g>
+<path d="M0 590H1280V634Q1280 650 1264 650H16Q0 650 0 634Z" fill="#d5ff5f"/>
+<text x="44" y="627" class="mono" font-size="17" font-weight="bold" fill="#101411">HELLO, WORLD. LET'S MAKE SOMETHING INTERESTING.</text><path d="M1193 610L1208 620L1193 630 M1160 620H1208" stroke="#101411" stroke-width="3" fill="none"/>
 </svg>

@@ -1,51 +1,55 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Raghav Gangrade — curious by default. Building, experimenting and figuring things out." />
+  <img src="./assets/header.svg" width="100%" alt="Raghav Gangrade. A mind with too many open tabs. Curiosity has a habit of becoming a project." />
 </p>
 
 <p align="center">
-  <b>AI/ML undergraduate · Builder · Robotics enthusiast</b><br>
-  <sub>Symbiosis University of Applied Sciences, Indore · India</sub>
+  <a href="#the-person-behind-the-projects">THE PERSON</a> &nbsp; ↗ &nbsp;
+  <a href="#my-workbench">THE WORKBENCH</a> &nbsp; ↗ &nbsp;
+  <a href="https://github.com/Gangrade-Raghav?tab=repositories">THE EXPERIMENTS</a>
 </p>
 
 <br>
 
-### Hey, I'm Raghav.
+### The person behind the projects
 
-I like understanding how things work—and finding out whether I can build them myself. That curiosity usually turns into code, occasionally into hardware, and very often into a project that's bigger than I originally intended.
+I'm **Raghav**, an **AI/ML undergraduate at Symbiosis University of Applied Sciences, Indore**. I like taking an idea from “wouldn't it be cool if…” to something I can run, test or hold in my hands.
 
-I'm studying **Artificial Intelligence & Machine Learning**, but my interests wander across **robotics, software, electronics, physics and systems design**. I'm especially drawn to the connections between them: how software reads the physical world, how machines make decisions, and how separate pieces become something useful together.
+My interests move between software, robotics, electronics and physics. Sometimes that means writing an app. Sometimes it means making robots cooperate. Sometimes it means discovering that my next hobby needs a much larger budget.
 
-I learn by building, breaking things, asking questions and going back for another attempt.
+**I learn by making things, figuring out why they fail, and trying again.** This profile is a window into that process.
 
 <br>
+
+<img src="./assets/interests.svg" width="100%" alt="Inside my head: Software—thinking in systems. Machines—ideas that can move. Questions—going down the rabbit hole." />
+
+<br>
+
+### My workbench
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### What pulls me in
+<sub>LANGUAGES I WORK WITH</sub>
 
-**Robotics & autonomy**<br>
-Machines that sense, decide and move.
+**Python · C / C++ · Kotlin**<br>
+JavaScript / TypeScript
 
-**Software & systems**<br>
-The architecture behind how things work together.
+<sub>APPS & INTERFACES</sub>
 
-**Hardware & experimentation**<br>
-Sensors, mechanisms and ideas you can actually test.
+Android · Jetpack Compose · React
 
 </td>
 <td width="50%" valign="top">
 
-### How I tend to work
+<sub>WHERE CODE MEETS HARDWARE</sub>
 
-Follow a question further than planned.
+**ROS 2 · Gazebo · RViz2**<br>
+Arduino · sensors · simulation
 
-Build something to understand it better.
+<sub>DAILY DRIVERS</sub>
 
-Spend far too long figuring out why one small thing breaks everything else.
-
-Get it working. Immediately think of what to add next.
+Linux · Git · VS Code
 
 </td>
 </tr>
@@ -53,38 +57,23 @@ Get it working. Immediately think of what to add next.
 
 <br>
 
-### Things you'll find around here
-
-Robotics experiments, Android apps, web projects, simulations and whatever question has my attention next.
-
-A few examples: [**NRDA-FA**](https://github.com/Gangrade-Raghav/SIH26123AMR), my work on decentralized robot fleets; [**Yantra**](https://github.com/Gangrade-Raghav/Yantra), a phone-sensor physics lab; and my [**portfolio source**](https://github.com/Gangrade-Raghav/new-portfolio).
-
-[Explore the repositories ↗](https://github.com/Gangrade-Raghav?tab=repositories)
+<details>
+<summary><b>A few things that escaped the idea stage ↗</b></summary>
 
 <br>
 
-### Tools I work with
-
-| Area | Tools & technologies |
+| Build | The question behind it |
 | :--- | :--- |
-| **Programming** | Python · C / C++ · Kotlin · JavaScript / TypeScript |
-| **Robotics & hardware** | ROS 2 · Gazebo · RViz2 · Arduino |
-| **Apps & web** | Android · Jetpack Compose · React |
-| **Everyday environment** | Linux · Git · VS Code |
+| [**NRDA-FA**](https://github.com/Gangrade-Raghav/SIH26123AMR) | How can robots coordinate a warehouse fleet without a central planner? |
+| [**Yantra**](https://github.com/Gangrade-Raghav/Yantra) | How much of a physics lab can fit inside a phone? |
+| [**Personal portfolio**](https://github.com/Gangrade-Raghav/new-portfolio) | What would a corner of the internet that feels like me look like? |
+
+[Browse everything ↗](https://github.com/Gangrade-Raghav?tab=repositories)
+
+</details>
 
 <br>
 
-### Beyond the code
+<img src="./assets/off-duty.svg" width="100%" alt="Off the clock: Tea. Iron Man. Impractically ambitious ideas. Too many ideas, finite budget, still building." />
 
-Tea is a recurring dependency. Iron Man is my favourite. GTA IV had personality. And my list of things I want to build tends to grow faster than my budget.
-
-I'm here to keep learning, share what I build, and meet people who enjoy turning ambitious ideas into working things.
-
-<br>
-
----
-
-<p align="center">
-  <b>There's probably a way to build it.</b><br>
-  <sub>Still learning. Usually experimenting. Already thinking about the next idea.</sub>
-</p>
+<p align="center"><sub>If you like building things, asking questions or making an overambitious idea work—we'll probably get along.</sub></p>
