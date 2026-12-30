@@ -1,101 +1,90 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Raghav Gangrade — building intelligence that moves. Robotics, distributed systems and software that meets the physical world." />
+  <img src="./assets/header.svg" width="100%" alt="Raghav Gangrade — curious by default. Building, experimenting and figuring things out." />
 </p>
 
 <p align="center">
-  <a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
-  <a href="#what-im-working-on">In progress</a> &nbsp; / &nbsp;
-  <a href="#the-workbench">The workbench</a> &nbsp; / &nbsp;
-  <a href="https://github.com/Gangrade-Raghav?tab=repositories">All repositories ↗</a>
+  <b>AI/ML undergraduate · Builder · Robotics enthusiast</b><br>
+  <sub>Symbiosis University of Applied Sciences, Indore · India</sub>
 </p>
 
 <br>
 
-### Software is interesting. Making it work in the physical world is better.
+### Hey, I'm Raghav.
 
-I'm **Raghav**, an AI/ML undergraduate at **Symbiosis University of Applied Sciences, Indore**. I build across robotics, distributed systems and sensor-driven software—with a particular interest in the messy boundary where algorithms meet hardware constraints.
+I like understanding how things work—and finding out whether I can build them myself. That curiosity usually turns into code, occasionally into hardware, and very often into a project that's bigger than I originally intended.
 
-My favourite problems involve multiple moving parts: robots negotiating shared space, sensors turning motion into measurements, and individual components becoming a system that actually works.
+I'm studying **Artificial Intelligence & Machine Learning**, but my interests wander across **robotics, software, electronics, physics and systems design**. I'm especially drawn to the connections between them: how software reads the physical world, how machines make decisions, and how separate pieces become something useful together.
+
+I learn by building, breaking things, asking questions and going back for another attempt.
 
 <br>
 
-## Selected work
-
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="50%" valign="top">
 
-<sub>01 / AUTONOMOUS SYSTEMS</sub>
+### What pulls me in
 
-### [NRDA-FA · Decentralized robot fleets ↗](https://github.com/Gangrade-Raghav/SIH26123AMR)
+**Robotics & autonomy**<br>
+Machines that sense, decide and move.
 
-A warehouse fleet where each robot computes its own task bids, routes and space-time claims. Peer coordination connects the fleet; a web console makes its behaviour visible.
+**Software & systems**<br>
+The architecture behind how things work together.
 
-**20 AMRs in Gazebo** · onboard planning · task allocation · deadlock recovery
-
-The engineering challenge: getting planning, reservations, local safety and recovery to cooperate under motion and communication constraints.
-
-<sub>ROS 2 JAZZY &nbsp; / &nbsp; GAZEBO HARMONIC &nbsp; / &nbsp; PYTHON</sub>
+**Hardware & experimentation**<br>
+Sensors, mechanisms and ideas you can actually test.
 
 </td>
-<td width="40%" valign="top">
+<td width="50%" valign="top">
 
-<sub>02 / SENSORS & SCIENTIFIC SOFTWARE</sub>
+### How I tend to work
 
-### [Yantra · A pocket physics lab ↗](https://github.com/Gangrade-Raghav/Yantra)
+Follow a question further than planned.
 
-An Android application that turns a phone's sensors into tools for physics experiments, data analysis and laboratory reports.
+Build something to understand it better.
 
-**Offline-first** · sensor telemetry · signal processing · on-device reporting
+Spend far too long figuring out why one small thing breaks everything else.
 
-<sub>KOTLIN &nbsp; / &nbsp; JETPACK COMPOSE &nbsp; / &nbsp; ANDROID SENSORS</sub>
+Get it working. Immediately think of what to add next.
 
 </td>
 </tr>
 </table>
 
-<a href="https://github.com/Gangrade-Raghav/SIH26123AMR">
-  <img src="https://raw.githubusercontent.com/Gangrade-Raghav/SIH26123AMR/main/docs/images/console.png" width="100%" alt="NRDA Fleet OS console: warehouse map, robot fleet, routes and operational telemetry" />
-</a>
-<p align="center"><sub>A look inside NRDA Fleet OS. <a href="https://github.com/Gangrade-Raghav/SIH26123AMR">Explore the architecture, simulation and experiments ↗</a></sub></p>
+<br>
+
+### Things you'll find around here
+
+Robotics experiments, Android apps, web projects, simulations and whatever question has my attention next.
+
+A few examples: [**NRDA-FA**](https://github.com/Gangrade-Raghav/SIH26123AMR), my work on decentralized robot fleets; [**Yantra**](https://github.com/Gangrade-Raghav/Yantra), a phone-sensor physics lab; and my [**portfolio source**](https://github.com/Gangrade-Raghav/new-portfolio).
+
+[Explore the repositories ↗](https://github.com/Gangrade-Raghav?tab=repositories)
 
 <br>
 
-## What I'm working on
+### Tools I work with
 
-| Thread | Current direction |
+| Area | Tools & technologies |
 | :--- | :--- |
-| **Robot coordination** | Decentralized planning, space-time reservations and recovery in congested environments. |
-| **Research & experiments** | Benchmarking NRDA-FA across maps and conditions; studying how latency changes coordination. |
-| **Software × hardware** | Middleware, telemetry and control interfaces that connect algorithms to physical systems. |
+| **Programming** | Python · C / C++ · Kotlin · JavaScript / TypeScript |
+| **Robotics & hardware** | ROS 2 · Gazebo · RViz2 · Arduino |
+| **Apps & web** | Android · Jetpack Compose · React |
+| **Everyday environment** | Linux · Git · VS Code |
 
 <br>
 
-## The workbench
+### Beyond the code
 
-**Robotics & simulation** &nbsp; `ROS 2` `Gazebo` `RViz2` `Multi-agent planning`
+Tea is a recurring dependency. Iron Man is my favourite. GTA IV had personality. And my list of things I want to build tends to grow faster than my budget.
 
-**Languages** &nbsp; `Python` `C / C++` `Kotlin` `JavaScript / TypeScript`
-
-**Tools & platforms** &nbsp; `Linux` `Git` `Android` `Arduino` `React`
-
-<details>
-<summary><b>What keeps me interested</b></summary>
-
-<br>
-
-- **Autonomy:** how agents make useful decisions with incomplete, delayed information.
-- **Systems integration:** what happens when individually sensible components interact.
-- **Instrumentation:** turning sensor readings into measurements you can reason about.
-- **Failure analysis:** reproducing a jam, understanding its cause, and testing the fix.
-
-</details>
+I'm here to keep learning, share what I build, and meet people who enjoy turning ambitious ideas into working things.
 
 <br>
 
 ---
 
 <p align="center">
-  <b>Build it. Observe it. Find the failure. Make it better.</b><br>
-  <sub>Robotics · distributed intelligence · experiments in the physical world</sub>
+  <b>There's probably a way to build it.</b><br>
+  <sub>Still learning. Usually experimenting. Already thinking about the next idea.</sub>
 </p>
