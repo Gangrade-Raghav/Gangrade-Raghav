@@ -1,74 +1,101 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Raghav Gangrade — building intelligence that moves. Robotics, distributed systems and software that meets the physical world." />
+</p>
 
-[![Raghav Gangrade](https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=45&pause=2000&color=00E5FF&center=true&vCenter=true&width=800&height=80&lines=RAGHAV+GANGRADE;SYSTEMS+ARCHITECT;EXPERIMENTAL+BUILDER)](https://github.com/raghavgangrade)
-
-[![Positioning](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=15&pause=3000&color=A1A1AA&center=true&vCenter=true&width=800&height=40&lines=Building+at+the+intersection+of+physical+sensors+and+compute;Bridging+raw+hardware+constraints+with+autonomous+intelligence;Designing+scalable+architectures+for+complex+systems)](https://github.com/raghavgangrade)
-
-<br>
-
-**`[ SYS.OP // IDENTITY PROTOCOL ]`**
-
-A **technically precise**, **engineering-driven** workspace focused on physical telemetry and experimental architectures.<br>
-**Systems-oriented** workflows merge bare-metal firmware, sensor fusion algorithms, and scalable full-stack deployments.
-
-<br><br>
-
-[![Divider](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=18&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=40&lines=❖+RESEARCH+%26+INTERESTS+❖)](https://github.com/raghavgangrade)
-
-</div>
-
-### ▰ Full-Stack & Mobile Architecture
-> ▪ Repositories containing the Kotlin and Jetpack Compose source code for offline-native Android hardware access (Yantra)  
-> ▪ Next.js, Supabase, and Vercel deployment architectures for web platforms (Ignis, Narmada School Website)  
-> ▪ Implementation of agentic AI workflows and API routing (Gemini API integrations)  
-
-### ▰ Embedded Systems & Bare-Metal Firmware
-> ▪ C++ codebase for ESP32 microcontrollers  
-> ▪ Custom drivers and scripts for raw sensor telemetry extraction (MPU6050, smartphone accelerometers/gyroscopes)  
-> ▪ Code optimized to compile and execute under severe compute limitations  
-
-### ▰ Physics & Materials Science Data Pipelines
-> ▪ Mathematical models and data-logging scripts used to measure RF attenuation for the carbonized RAM tiles  
-> ▪ Kinematic equations and spatial modeling scripts for the APEX Frame exosuit  
-> ▪ LaTeX source code and mathematical derivations for the independent theoretical physics paper  
+<p align="center">
+  <a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
+  <a href="#what-im-working-on">In progress</a> &nbsp; / &nbsp;
+  <a href="#the-workbench">The workbench</a> &nbsp; / &nbsp;
+  <a href="https://github.com/Gangrade-Raghav?tab=repositories">All repositories ↗</a>
+</p>
 
 <br>
 
-<div align="center">
+### Software is interesting. Making it work in the physical world is better.
 
-[![Divider](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=18&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=40&lines=❖+TECHNOLOGY+STACK+❖)](https://github.com/raghavgangrade)
+I'm **Raghav**, an AI/ML undergraduate at **Symbiosis University of Applied Sciences, Indore**. I build across robotics, distributed systems and sensor-driven software—with a particular interest in the messy boundary where algorithms meet hardware constraints.
 
-</div>
+My favourite problems involve multiple moving parts: robots negotiating shared space, sensors turning motion into measurements, and individual components becoming a system that actually works.
 
-| ❖ LAYER | ❖ TECHNOLOGIES & DOMAINS |
+<br>
+
+## Selected work
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+<sub>01 / AUTONOMOUS SYSTEMS</sub>
+
+### [NRDA-FA · Decentralized robot fleets ↗](https://github.com/Gangrade-Raghav/SIH26123AMR)
+
+A warehouse fleet where each robot computes its own task bids, routes and space-time claims. Peer coordination connects the fleet; a web console makes its behaviour visible.
+
+**20 AMRs in Gazebo** · onboard planning · task allocation · deadlock recovery
+
+The engineering challenge: getting planning, reservations, local safety and recovery to cooperate under motion and communication constraints.
+
+<sub>ROS 2 JAZZY &nbsp; / &nbsp; GAZEBO HARMONIC &nbsp; / &nbsp; PYTHON</sub>
+
+</td>
+<td width="40%" valign="top">
+
+<sub>02 / SENSORS & SCIENTIFIC SOFTWARE</sub>
+
+### [Yantra · A pocket physics lab ↗](https://github.com/Gangrade-Raghav/Yantra)
+
+An Android application that turns a phone's sensors into tools for physics experiments, data analysis and laboratory reports.
+
+**Offline-first** · sensor telemetry · signal processing · on-device reporting
+
+<sub>KOTLIN &nbsp; / &nbsp; JETPACK COMPOSE &nbsp; / &nbsp; ANDROID SENSORS</sub>
+
+</td>
+</tr>
+</table>
+
+<a href="https://github.com/Gangrade-Raghav/SIH26123AMR">
+  <img src="https://raw.githubusercontent.com/Gangrade-Raghav/SIH26123AMR/main/docs/images/console.png" width="100%" alt="NRDA Fleet OS console: warehouse map, robot fleet, routes and operational telemetry" />
+</a>
+<p align="center"><sub>A look inside NRDA Fleet OS. <a href="https://github.com/Gangrade-Raghav/SIH26123AMR">Explore the architecture, simulation and experiments ↗</a></sub></p>
+
+<br>
+
+## What I'm working on
+
+| Thread | Current direction |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=00E5FF) ![C++](https://img.shields.io/badge/C++-00E5FF?style=for-the-badge&logo=c%2B%2B&logoColor=black) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=00E5FF) ![HTML](https://img.shields.io/badge/HTML-00E5FF?style=for-the-badge&logo=html5&logoColor=black) ![CSS](https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css3&logoColor=00E5FF) |
-| **Development** | ![Git](https://img.shields.io/badge/Git-00E5FF?style=for-the-badge&logo=git&logoColor=black) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=00E5FF) ![Linux](https://img.shields.io/badge/Linux-00E5FF?style=for-the-badge&logo=linux&logoColor=black) |
-| **Domains** | ![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-161B22?style=for-the-badge) ![Robotics](https://img.shields.io/badge/Robotics-00E5FF?style=for-the-badge) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-161B22?style=for-the-badge) ![Sensor Fusion](https://img.shields.io/badge/Sensor%20Fusion-00E5FF?style=for-the-badge) ![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-161B22?style=for-the-badge) ![Aerospace Systems](https://img.shields.io/badge/Aerospace%20Systems-00E5FF?style=for-the-badge) ![Mechanical Design](https://img.shields.io/badge/Mechanical%20Design-161B22?style=for-the-badge) |
-| **Design & Engineering** | ![CAD](https://img.shields.io/badge/CAD-00E5FF?style=for-the-badge&logo=autodesk&logoColor=black) ![Figma](https://img.shields.io/badge/Figma-161B22?style=for-the-badge&logo=figma&logoColor=00E5FF) |
+| **Robot coordination** | Decentralized planning, space-time reservations and recovery in congested environments. |
+| **Research & experiments** | Benchmarking NRDA-FA across maps and conditions; studying how latency changes coordination. |
+| **Software × hardware** | Middleware, telemetry and control interfaces that connect algorithms to physical systems. |
 
 <br>
 
-<div align="center">
+## The workbench
 
-[![Divider](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=18&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=40&lines=❖+ACTIVE+SYSTEMS+%26+PROJECTS+❖)](https://github.com/raghavgangrade)
+**Robotics & simulation** &nbsp; `ROS 2` `Gazebo` `RViz2` `Multi-agent planning`
 
-</div>
+**Languages** &nbsp; `Python` `C / C++` `Kotlin` `JavaScript / TypeScript`
 
-| IDENTIFIER | SYSTEM ARCHITECTURE SUMMARY |
-| :--- | :--- |
-| ![Yantra](https://img.shields.io/badge/SYS_01-Yantra-00E5FF?style=for-the-badge) | Motion intelligence platform built around accelerometers, gyroscopes, magnetometers, and sensor fusion. |
-| ![Study Tracker](https://img.shields.io/badge/SYS_02-Study%20Tracker-161B22?style=for-the-badge) | A productivity platform that tracks study sessions, analytics, streaks, and rankings. |
-| ![Robotics Experiments](https://img.shields.io/badge/SYS_03-Robotics%20Experiments-00E5FF?style=for-the-badge) | Hardware, sensors, control systems, and autonomous systems exploration. |
-| ![Physics Simulations](https://img.shields.io/badge/SYS_04-Physics%20Simulations-161B22?style=for-the-badge) | Interactive simulations and engineering-focused visualizations. |
-| ![Computer Vision](https://img.shields.io/badge/SYS_05-Computer%20Vision-00E5FF?style=for-the-badge) | Experiments in AI-powered perception and image processing. |
+**Tools & platforms** &nbsp; `Linux` `Git` `Android` `Arduino` `React`
 
-<br><br>
+<details>
+<summary><b>What keeps me interested</b></summary>
 
-<div align="center">
+<br>
 
-### **`// ARCHITECTED FOR PRECISION. ENGINEERED FOR AUTONOMY. //`**
+- **Autonomy:** how agents make useful decisions with incomplete, delayed information.
+- **Systems integration:** what happens when individually sensible components interact.
+- **Instrumentation:** turning sensor readings into measurements you can reason about.
+- **Failure analysis:** reproducing a jam, understanding its cause, and testing the fix.
 
-[![Terminal Standby](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=14&pause=3000&color=00E5FF&center=true&vCenter=true&width=800&height=30&lines=END+OF+TRANSMISSION...)](https://github.com/raghavgangrade)
+</details>
 
-</div>
+<br>
+
+---
+
+<p align="center">
+  <b>Build it. Observe it. Find the failure. Make it better.</b><br>
+  <sub>Robotics · distributed intelligence · experiments in the physical world</sub>
+</p>
